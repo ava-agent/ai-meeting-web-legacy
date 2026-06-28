@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { SparklesIcon, DocumentTextIcon, PhotoIcon, GiftIcon, CheckCircleIcon, ArrowRightIcon, ClockIcon, UsersIcon, MapPinIcon } from '@heroicons/react/24/outline'
+import { SparklesIcon, DocumentTextIcon, PhotoIcon, GiftIcon, ArrowRightIcon, ClockIcon, UsersIcon, MapPinIcon } from '@heroicons/react/24/outline'
 import { CheckCircleIcon as CheckCircleSolidIcon } from '@heroicons/react/24/solid'
-import { aiService, MeetingData, AIGenerationResult } from '../services/aiService'
+import { aiService, AIGenerationResult } from '../services/aiService'
 
 const MeetingPlanner = () => {
   const [currentStep, setCurrentStep] = useState(1)

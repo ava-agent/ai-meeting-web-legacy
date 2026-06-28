@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { SparklesIcon, DocumentTextIcon, PhotoIcon, CalendarIcon, GiftIcon, UserGroupIcon, CheckCircleIcon, StarIcon } from '@heroicons/react/24/outline'
+import { SparklesIcon, DocumentTextIcon, PhotoIcon, CalendarIcon, GiftIcon, UserGroupIcon, CheckCircleIcon } from '@heroicons/react/24/outline'
 import { StarIcon as StarSolidIcon } from '@heroicons/react/24/solid'
 
 const HomePage = () => {

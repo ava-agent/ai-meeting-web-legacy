@@ -21,8 +21,6 @@ export interface AIGenerationResult {
 const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms))
 
 class AIService {
-  private baseURL = process.env.REACT_APP_AI_API_URL || '/api/ai'
-
   // 生成会议议程
   async generateAgenda(meetingData: MeetingData): Promise<AIGenerationResult> {
     try {
@@ -283,5 +281,4 @@ class AIService {
 // 导出单例实例
 export const aiService = new AIService()
 export default aiService
-
 
