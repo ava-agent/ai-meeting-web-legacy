@@ -2,6 +2,8 @@
 
 > AI 驱动的会议策划平台 —— 输入会议信息，一键生成议程、演讲稿、海报、伴手礼方案。
 
+> 维护状态：本仓库保留早期 React/Vite UI 原型，AI 服务仍为 Mock，不对应当前生产部署。现行产品仓库为 [ava-agent/meeting-agent](https://github.com/ava-agent/meeting-agent)，线上地址为 [meeting.rxcloud.group](https://meeting.rxcloud.group)。
+
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
